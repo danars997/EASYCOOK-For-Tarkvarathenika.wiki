@@ -1,7 +1,7 @@
 # Welcome to the EASYCOOK-For-Tarkvarathenika wiki!
 ## [Project Plan](files/Projektiplaan.pdf "Project Presentation PDF")
 ### Esimene vahearuanne 
-Iteratsioon
+1. Iteratsioon
 
 
 User story 1: Uue kasutajana saab retseptid vaadata, et neid pärast tellida.
