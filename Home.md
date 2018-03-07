@@ -6,25 +6,34 @@
 
 **User story 1: Uue kasutajana saab retseptid vaadata, et neid pärast tellida.**
 
-* Task 1: Looma retseptide andmebaas.
-(4. märtsiks, vastutaja Jekaterina Podpovedkina, 20)
-* Task 2: Looma veebileht mis näitab kõik retseptid.
-(5. märtsiks, Jekaterina Dudina, 13)
+* Task 1: Koguda retseptid. 
+(4. märtsiks, vastutaja Jekaterina Podpovedkina, 3)
+* Task 2: Looma veebileht, mis näitab kõik retseptid. 
+(5. märtsiks, Jekaterina Podpovedkina, 5)
 * Task 3: Teha nuppu, mille vajutamisel saame lehele tellimuse registreerimiseks. 
 (5. märtsiks, Jekaterina Dudina, 3)
-* Task 4: Seadistada andmebaas ja veebileht. 
-(6. märtsiks, Arseni Krutikov, 20)
+* Task 4: Teha veebileht roa tellimiseks. 
+(6. märtsiks, Jekaterina Dudina, 5)
+* Task 5: Teha eraldi veebileht iga retsepti jaoks 
+(6. märtsiks, Arseni Krutikov, 8)
+
 
 **Esimese iteratsiooni jooksul me tegime:**
+
 * lõime repositoorium GitHub’is (Arseni Krutikov)
 * kirjutasime projekti plan (Jekaterina Podpovedkina)
 * tegime veebilehe prototüüp html (Jekaterina Dudina)
 * kirjutasime User Story (kogu meeskond)
 * tutvusime programmidega ja otsustasime mida kasutada (kogu meeskond)
+*(kogusime retseptid (Jekaterina Podpovedkina)  
+*tegime kodu veebileht, kus on näha kõik road (Jekaterina Podpovedkina)  
+*tegime eraldi leht iga retsepti jaoks (Arseni Krutikov)
+*tegime veebileht roa tellimiseks (Jekaterina Dudina)
+
 
 **Ülevaade projekti seisust:**
 
-Meil on veebilehe html prototüüp, mis on vaja ümber teha kasutades React, mis on uus meie jaoks va võib probleeme tekitada. Juba on olemas retseptid ja pildid nende jaoks, mida on vaja kujuneda andmebaasiks, me ei ole kindel, mida on vaja kasutada selle tegemiseks, aga me uurime seda.
+Meil on kodu lehekülg, kus on võimalus vaadata kõik road ja vajutades ühele neist võib vaadata iga roa ingredientid ja retsept eraldi lehel. Iga retsepti lehel on nupp, mille vajutamisel sattud uuele lehele roa tellimiseks, aga praegu see info ei salvesta kuhugi, see on teise iteratsiooni osa. 
 
 ### **Viis lean põhimõtet**
 * **Amplify learning**
@@ -45,7 +54,19 @@ We try to maintain integrity, both perceived and conceptual, by focusing on cust
 
 
 
+**2. Iteratsioon**
 
+
+**User story 1: Uue kasutajana saab tellimust täita, et ingredientid saada.**
+
+* Task 1: Kujuneda tellimuse leht. 
+(14. märtsiks, vastutaja Jekaterina Podpovedkina, 3)
+* Task 2: Looma andmebaas. 
+(21. märtsiks, kogu meeskond, 20)
+* Task 3: Seadistada andmebaas ja server. 
+(28. märtsiks, Arseni Krutikov, 20)
+* Task 4: Seadistada veebileht ja andmebaas. 
+(28. märtsiks, Jekaterina Dudina, 20)
 
 
 	
