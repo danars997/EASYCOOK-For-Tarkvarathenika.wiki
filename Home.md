@@ -25,10 +25,10 @@
 * tegime veebilehe prototüüp html (Jekaterina Dudina)
 * kirjutasime User Story (kogu meeskond)
 * tutvusime programmidega ja otsustasime mida kasutada (kogu meeskond)
-*(kogusime retseptid (Jekaterina Podpovedkina)  
-*tegime kodu veebileht, kus on näha kõik road (Jekaterina Podpovedkina)  
-*tegime eraldi leht iga retsepti jaoks (Arseni Krutikov)
-*tegime veebileht roa tellimiseks (Jekaterina Dudina)
+* kogusime retseptid (Jekaterina Podpovedkina)  
+* tegime kodu veebileht, kus on näha kõik road (Jekaterina Podpovedkina)  
+* tegime eraldi leht iga retsepti jaoks (Arseni Krutikov)
+* tegime veebileht roa tellimiseks (Jekaterina Dudina)
 
 
 **Ülevaade projekti seisust:**
