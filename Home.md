@@ -1,10 +1,11 @@
 # Welcome to the EASYCOOK-For-Tarkvarathenika wiki!
 ## [Project Plan](files/Projektiplaan.pdf "Project Presentation PDF")
-### Esimene vahearuanne 
-**1. Iteratsioon**
+
+# Esimene vahearuanne 
+## 1. Iteratsioon
 
 
-**User story 1: Uue kasutajana saab retseptid vaadata, et neid pärast tellida.**
+### User story 1: Uue kasutajana saab retseptid vaadata, et neid pärast tellida.
 
 * Task 1: Koguda retseptid. 
 (4. märtsiks, vastutaja Jekaterina Podpovedkina, 3)
@@ -18,7 +19,7 @@
 (6. märtsiks, Arseni Krutikov, 8)
 
 
-**Esimese iteratsiooni jooksul me tegime:**
+### Esimese iteratsiooni jooksul me tegime:
 
 * lõime repositoorium GitHub’is (Arseni Krutikov)
 * kirjutasime projekti plan (Jekaterina Podpovedkina)
@@ -31,11 +32,11 @@
 * tegime veebileht roa tellimiseks (Jekaterina Dudina)
 
 
-**Ülevaade projekti seisust:**
+### Ülevaade projekti seisust:
 
 Meil on kodu lehekülg, kus on võimalus vaadata kõik road ja vajutades ühele neist võib vaadata iga roa ingredientid ja retsept eraldi lehel. Iga retsepti lehel on nupp, mille vajutamisel sattud uuele lehele roa tellimiseks, aga praegu see info ei salvesta kuhugi, see on teise iteratsiooni osa. 
 
-### **Viis lean põhimõtet**
+# Viis lean põhimõtet
 * **Amplify learning**
 
 We believe that practice makes perfect and that the best products are built when their creators iterate and learn from what customers love.
@@ -54,10 +55,10 @@ We try to maintain integrity, both perceived and conceptual, by focusing on cust
 
 
 
-**2. Iteratsioon**
+## 2. Iteratsioon
 
 
-**User story 1: Uue kasutajana saab tellimust täita, et ingredientid saada.**
+### User story 1: Uue kasutajana saab tellimust täita, et ingredientid saada.
 
 * Task 1: Kujuneda tellimuse leht. 
 (14. märtsiks, vastutaja Jekaterina Podpovedkina, 3)
