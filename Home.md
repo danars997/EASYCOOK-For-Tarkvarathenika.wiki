@@ -69,6 +69,22 @@ We try to maintain integrity, both perceived and conceptual, by focusing on cust
 (28. märtsiks, Jekaterina Dudina, 20)
 
 
+# Retrospective
+## Keep
+* Kohtumised
+* Meeskonna head suhted
+* Meeskonna töö
+## More
+* Uusi teadmisi saada
+* Individuaalne töö
+## Less
+* Frontend
+## Start
+* Backend
+* Töö andmebaasiga
+* Töö serveriga
+## Stop
+* Design
 	
 
 
