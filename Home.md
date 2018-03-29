@@ -86,7 +86,7 @@ We try to maintain integrity, both perceived and conceptual, by focusing on cust
 * Töö serveriga
 ## Stop
 * Design
-
+## Burndown chart
 ![](https://scontent-arn2-1.xx.fbcdn.net/v/t34.0-12/29665665_1055465434591493_1657000887_n.png?_nc_cat=0&oh=8e225a951e048b59d785c41cf1d5997f&oe=5ABE3FB0)
 	
 
