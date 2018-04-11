@@ -63,11 +63,11 @@ We try to maintain integrity, both perceived and conceptual, by focusing on cust
 * Task 1: Kujuneda tellimuse leht. 
 (14. märtsiks, vastutaja Jekaterina Podpovedkina, 3)
 * Task 2: Looma andmebaas. 
-(21. märtsiks, kogu meeskond, 20)
+(21. märtsiks, kogu meeskond, 3)
 * Task 3: Seadistada andmebaas ja server. 
-(28. märtsiks, Arseni Krutikov, 20)
+(8. aprilliks, kogu meeskond, 20)
 * Task 4: Seadistada veebileht ja andmebaas. 
-(28. märtsiks, Jekaterina Dudina, 20)
+(11. aprilliks, kogu meeskond, 20)
 
 
 # Retrospective
@@ -90,5 +90,16 @@ We try to maintain integrity, both perceived and conceptual, by focusing on cust
 ![](https://scontent-arn2-1.xx.fbcdn.net/v/t34.0-12/30118662_1062889290515774_532090667_n.png?_nc_cat=0&oh=3d7d9e3689eefc26db3005d03513c850&oe=5AD0970B)
 
 	
+## 3. Iteratsioon
 
 
+### User story 1: Firma töötajana saab tellimuse andmed näha, et ingredientid saata klientidele.
+
+* Task 1: Teha veebileht, kus on näha kõike tellimuste andmed. 
+(20. aprilliks, vastutaja Jekaterina Podpovedkina, 3)
+* Task 2: Siduda veebileht serveriga. 
+(30. aprilliks, vastutaja kogu meeskond, 20)
+* Task 3: Luua kaitse, et ainult töötajad võiksid seda vaadata (parool). 
+(14. maiks, vastutaja kogu meeskond, 20)
+* Task 4: Luua DELETE ja UPDATE methods. 
+(16. maiks, vastutaja kogu meeskond, 9)
