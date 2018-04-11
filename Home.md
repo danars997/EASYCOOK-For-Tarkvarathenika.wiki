@@ -87,7 +87,7 @@ We try to maintain integrity, both perceived and conceptual, by focusing on cust
 ## Stop
 * Design
 ## Burndown chart
-![](images/Burndown.png)
+![](images/Burndown.ext)
 	
 
 
