@@ -103,3 +103,6 @@ We try to maintain integrity, both perceived and conceptual, by focusing on cust
 (14. maiks, vastutaja kogu meeskond, 20)
 * Task 4: Luua DELETE ja UPDATE methods. 
 (16. maiks, vastutaja kogu meeskond, 9)
+
+### Turvatesti kokkuvõte
+Me otsustasime, et meie veebilehe kasutamiseks ei ole vaja registreerida ja see tähendab, et meil ei ole userit, sellepärast ei ole midagi praegu, mida me võiksime kontrollida.
