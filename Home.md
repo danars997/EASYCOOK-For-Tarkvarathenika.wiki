@@ -116,3 +116,5 @@ Me otsustasime, et meie veebilehe kasutamiseks ei ole vaja registreerida ja see 
 Esimene rühm oli veebilehega rahul. Pildid on suured ja ilusad, värvid on mõnusad, kogu vajalik informatsioon on olemas.
 Teine rühm oli nõus sellega, et pildid ja värvid on hästi valitud, aga nad ütlesid, et oleks parem, kui oleksid hinnad ka kirjutatud, kuna ilma selleta on raske midagi valida.
 
+Kokkuvõtte: esimene variant on parem, kuna inimestele on tähtis saada kogu informatsioon valiku tegemiseks.
+
