@@ -106,3 +106,9 @@ We try to maintain integrity, both perceived and conceptual, by focusing on cust
 
 ## Turvatesti kokkuvõte
 Me otsustasime, et meie veebilehe kasutamiseks ei ole vaja registreerida ja see tähendab, et meil ei ole userit, sellepärast ei ole midagi praegu, mida me võiksime kontrollida.
+
+## A/B testing
+### A grupp
+### B grupp
+### Järeldus
+
