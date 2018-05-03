@@ -113,4 +113,6 @@ Me otsustasime, et meie veebilehe kasutamiseks ei ole vaja registreerida ja see 
 ### B grupp
 ![](https://scontent-frt3-2.xx.fbcdn.net/v/t1.15752-9/31901853_1627860613994473_8698380141107085312_n.png?_nc_cat=0&oh=929edadf180341344bbbf536c9440d2c&oe=5B91EA57)
 ### Järeldus
+Esimene rühm oli veebilehega rahul. Pildid on suured ja ilusad, värvid on mõnusad, kogu vajalik informatsioon on olemas.
+Teine rühm oli nõus sellega, et pildid ja värvid on hästi valitud, aga nad ütlesid, et oleks parem, kui oleksid hinnad ka kirjutatud, kuna ilma selleta on raske midagi valida.
 
