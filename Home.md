@@ -111,5 +111,6 @@ Me otsustasime, et meie veebilehe kasutamiseks ei ole vaja registreerida ja see 
 ### A grupp
 ![](https://scontent-frt3-2.xx.fbcdn.net/v/t1.15752-9/31818393_1941485945923624_2300446528835158016_n.png?_nc_cat=0&oh=b7c9e72edec8c6c0d9bbae2b9b54d0ed&oe=5B8DC73D)
 ### B grupp
+![](https://scontent-frt3-2.xx.fbcdn.net/v/t1.15752-9/31901853_1627860613994473_8698380141107085312_n.png?_nc_cat=0&oh=929edadf180341344bbbf536c9440d2c&oe=5B91EA57)
 ### Järeldus
 
