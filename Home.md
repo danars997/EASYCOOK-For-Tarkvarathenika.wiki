@@ -109,6 +109,7 @@ Me otsustasime, et meie veebilehe kasutamiseks ei ole vaja registreerida ja see 
 
 ## A/B testing
 ### A grupp
+![](https://scontent-frt3-2.xx.fbcdn.net/v/t1.15752-9/31818393_1941485945923624_2300446528835158016_n.png?_nc_cat=0&oh=b7c9e72edec8c6c0d9bbae2b9b54d0ed&oe=5B8DC73D)
 ### B grupp
 ### Järeldus
 
