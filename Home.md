@@ -136,15 +136,7 @@ Administrator, kui ettevõtte esindaja, võib vaadata kõikide tellimuste andmed
 ![](https://github.com/danars997/EASYCOOK-For-Tarkvarathenika/blob/master/K%C3%BCsitlus.png?raw=true)
 ![](https://github.com/danars997/EASYCOOK-For-Tarkvarathenika/blob/master/K%C3%BCsitlus1.png?raw=true)
 ![](https://github.com/danars997/EASYCOOK-For-Tarkvarathenika/blob/master/K%C3%BCsitlus2.png?raw=true)
-**Soovitused või ettepanekud**
-* mul on üks pakkumis kodulehe kohta, selleks et sinna sattuda on vaja nupputada logo pildile
-* mulle ei meeldinud roheline kast veebilehe alguses, sest see liiga torkab silma. Ei meeldinud ka pilt, mis on pepperone pizza peal, sest teised piltid on ühes stiilis tehtud aga see näeb välja teistmoodi. on vajalik lisada leht about, kus on kirjas milleks see rakendus vajalik on ja kuidas toimub kohaletoomine ja maksmine
-* Oleks tore, kui e-mail okeks clickable, et oleks võimalik kohe kirja saata
-* tahaks, et mõned pildid oleksid ilusam
-* puudub informatsioon selle kohta, kuidas see ettevõtte üldse töötab
-* lisada lehekülg "about us"
-* lisada hindade kategooriad
-* mulle tahaks, et esimesel lehel oleks informatsioon selle kohta, kuidas kohaletoimetamine ja maksmine toimub
+![](https://github.com/danars997/EASYCOOK-For-Tarkvarathenika/blob/master/soovitused.PNG?raw=true)
 
 ## Järeldus
 Küsitluse käigus oli saadud 22 vastust. Ülekuulatavatele näidati rakendust seletati selle idee ja anti võimalust iseseisvalt selle funtsionaalsust uurida. Pärast seda oli viidud küsitlus, kus küsitati kuidas neile meeldib üldine veebilehe disain, kas roogade kategoriatesse jagamine on vajalik, ja kas ingredientide ja rogade valmistamise protsessi detailne kirjeldus on selles veebilehes vajalik. Samuti küsiti mõned soovitused või ettepanekud veebilehe arendamiseks.
