@@ -124,7 +124,9 @@ Kokkuvõtte: esimene variant on parem, kuna inimestele on tähtis saada kogu inf
 
 ## Ülevaade tootest 
 See toote on suunatud nendele inimestele, kes armastavad toitu valmistada kodus või tahavad oma sugulasi või sõpru maitsva roaga rõõmustada, aga neil ei ole piisavalt aega, et poodi minna, või nad tahavad proovida mingid ebatavalised road, aga ingredientid nende jaoks on raske poest leida.
+
 Tegu on veebilehega, mis annab kliendile võimalust vaadata erinevaid rogasid, ingrediendid mis on vaja nende rogade valmistamiseks ja kogu valmistamise protsess. Kui klient valib retsept mis talle meeldib, siis ta võib tellida koju täpne ingredientide hulk selle roa valmistamiseks vastavalt sellele kui palju portsu ta valib.
+
 Administrator, kui ettevõtte esindaja, võib vaadata kõikide tellimuste andmed, selleks et ingredientid kohale toimetada. 
 
 ## Burndown chart
@@ -143,4 +145,10 @@ Administrator, kui ettevõtte esindaja, võib vaadata kõikide tellimuste andmed
 * lisada lehekülg "about us"
 * lisada hindade kategooriad
 * mulle tahaks, et esimesel lehel oleks informatsioon selle kohta, kuidas kohaletoimetamine ja maksmine toimub
+
 ## Järeldus
+Küsitluse käigus oli saadud 22 vastust. Ülekuulatavatele näidati rakendust seletati selle idee ja anti võimalust iseseisvalt selle funtsionaalsust uurida. Pärast seda oli viidud küsitlus, kus küsitati kuidas neile meeldib üldine veebilehe disain, kas roogade kategoriatesse jagamine on vajalik, ja kas ingredientide ja rogade valmistamise protsessi detailne kirjeldus on selles veebilehes vajalik. Samuti küsiti mõned soovitused või ettepanekud veebilehe arendamiseks.
+
+Saadud tulemused näitasid, et üldine veebilehe disain kasutajatele meeldib, aga mõned neist märkasid, et mõned piltid võiksid olla ilusam. Mis puutub kategoriatesse jagamist ja ingredientide ja valmistamise protsessi kirjeldust, kõik ülekuulavad otsustasid, et see on kasulik ja nad kasutaksid seda. Samuti pakuti, lisada leht informatsiooniga selle kohta kuidas toimub maksmine ja kohaletoimetamine, ja lisada mõned lisafunktsioonid nagu sorteerimine hindade järgi või teha e-mail clickable, et  kohe kirja saata.  
+
+Võib teha järeldust, et need toote võimalused, mis on juba olemas on vajalikud, aga toote võib veel arendada ja parandada. 
