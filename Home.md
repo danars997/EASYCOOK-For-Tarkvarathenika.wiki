@@ -96,9 +96,9 @@ We try to maintain integrity, both perceived and conceptual, by focusing on cust
 ### User story 1: Firma töötajana saab tellimuse andmed näha, et ingredientid saata klientidele.
 
 * Task 1: Teha veebileht, kus on näha kõike tellimuste andmed. 
-(20. aprilliks, vastutaja Jekaterina Podpovedkina, 3)
+(1. maiks, vastutaja Jekaterina Podpovedkina, 3)
 * Task 2: Siduda veebileht serveriga. 
-(30. aprilliks, vastutaja kogu meeskond, 20)
+(8. maiks, vastutaja kogu meeskond, 20)
 * Task 3: Luua kaitse, et ainult töötajad võiksid seda vaadata (parool). 
 (14. maiks, vastutaja kogu meeskond, 20)
 * Task 4: Luua DELETE ja UPDATE methods. 
@@ -118,3 +118,4 @@ Teine rühm oli nõus sellega, et pildid ja värvid on hästi valitud, aga nad �
 
 Kokkuvõtte: esimene variant on parem, kuna inimestele on tähtis saada kogu informatsioon valiku tegemiseks.
 
+![](https://drive.google.com/drive/my-drive)
