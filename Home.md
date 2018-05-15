@@ -122,6 +122,11 @@ Kokkuvõtte: esimene variant on parem, kuna inimestele on tähtis saada kogu inf
 ![](https://github.com/danars997/EASYCOOK-For-Tarkvarathenika/blob/master/diagramm1.png?raw=true)
 ![](https://github.com/danars997/EASYCOOK-For-Tarkvarathenika/blob/master/diagramm2.png?raw=true)
 
+## Ülevaade tootest 
+See toote on suunatud nendele inimestele, kes armastavad toitu valmistada kodus või tahavad oma sugulasi või sõpru maitsva roaga rõõmustada, aga neil ei ole piisavalt aega, et poodi minna, või nad tahavad proovida mingid ebatavalised road, aga ingredientid nende jaoks on raske poest leida.
+Tegu on veebilehega, mis annab kliendile võimalust vaadata erinevaid rogasid, ingrediendid mis on vaja nende rogade valmistamiseks ja kogu valmistamise protsess. Kui klient valib retsept mis talle meeldib, siis ta võib tellida koju täpne ingredientide hulk selle roa valmistamiseks vastavalt sellele kui palju portsu ta valib.
+Administrator, kui ettevõtte esindaja, võib vaadata kõikide tellimuste andmed, selleks et ingredientid kohale toimetada. 
+
 ## Burndown chart
 ![](https://github.com/danars997/EASYCOOK-For-Tarkvarathenika/blob/master/burndown%20chart.png?raw=true)
 
@@ -138,4 +143,4 @@ Kokkuvõtte: esimene variant on parem, kuna inimestele on tähtis saada kogu inf
 * lisada lehekülg "about us"
 * lisada hindade kategooriad
 * mulle tahaks, et esimesel lehel oleks informatsioon selle kohta, kuidas kohaletoimetamine ja maksmine toimub
-### Järeldus
+## Järeldus
