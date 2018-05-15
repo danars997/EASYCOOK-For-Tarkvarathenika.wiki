@@ -120,3 +120,4 @@ Kokkuvõtte: esimene variant on parem, kuna inimestele on tähtis saada kogu inf
 
 ![](https://drive.google.com/file/d/1HC6AixMAgHmxGYPQoIpNgyQS9G_Fo8mx/view)
 ![](https://drive.google.com/file/d/17J-v0axgEn0yN-TbYj52BhOXHfm2Im-p/view?usp=sharing)
+![](file:///C:/Users/Katjuska/Desktop/TTU/tarkvaratehnika/diadramm1.png)
