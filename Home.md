@@ -118,4 +118,4 @@ Teine r체hm oli n천us sellega, et pildid ja v채rvid on h채sti valitud, aga nad �
 
 Kokkuv천tte: esimene variant on parem, kuna inimestele on t채htis saada kogu informatsioon valiku tegemiseks.
 
-![](https://drive.google.com/drive/my-drive)
+![](https://drive.google.com/open?id=1HC6AixMAgHmxGYPQoIpNgyQS9G_Fo8mx)
