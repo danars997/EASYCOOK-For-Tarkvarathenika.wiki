@@ -124,3 +124,9 @@ Kokkuvõtte: esimene variant on parem, kuna inimestele on tähtis saada kogu inf
 
 ## Burndown chart
 ![](https://github.com/danars997/EASYCOOK-For-Tarkvarathenika/blob/master/burndown%20chart.png?raw=true)
+
+## Tootetest (küsitlus)
+![](https://github.com/danars997/EASYCOOK-For-Tarkvarathenika/blob/master/K%C3%BCsitlus.png?raw=true)
+![](https://github.com/danars997/EASYCOOK-For-Tarkvarathenika/blob/master/K%C3%BCsitlus1.png?raw=true)
+![](https://github.com/danars997/EASYCOOK-For-Tarkvarathenika/blob/master/K%C3%BCsitlus2.png?raw=true)
+### Järeldus
