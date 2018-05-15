@@ -118,6 +118,9 @@ Teine r체hm oli n천us sellega, et pildid ja v채rvid on h채sti valitud, aga nad �
 
 Kokkuv천tte: esimene variant on parem, kuna inimestele on t채htis saada kogu informatsioon valiku tegemiseks.
 
-![](https://drive.google.com/file/d/1HC6AixMAgHmxGYPQoIpNgyQS9G_Fo8mx/view)
-![](https://drive.google.com/file/d/17J-v0axgEn0yN-TbYj52BhOXHfm2Im-p/view?usp=sharing)
+## Diagrammid
 ![](https://github.com/danars997/EASYCOOK-For-Tarkvarathenika/blob/master/diadramm1.png?raw=true)
+![](https://github.com/danars997/EASYCOOK-For-Tarkvarathenika/blob/master/diagramm2.png?raw=true)
+
+## Burndown chart
+![](https://github.com/danars997/EASYCOOK-For-Tarkvarathenika/blob/master/burndown%20chart.png?raw=true)
